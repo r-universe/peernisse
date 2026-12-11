@@ -1,5 +1,10 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/peernisse/peernisse.r-universe.dev
 	branch = HEAD
+[submodule "edxtras"]
+	path = edxtras
+	url = https://github.com/peernisse/edxtras
+[submodule "ggsuppress"]
+	path = ggsuppress
+	url = https://github.com/peernisse/ggsuppress
